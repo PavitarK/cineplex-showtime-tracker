@@ -1,0 +1,5 @@
+.env
+cineplex.log
+screenshots/
+__pycache__/
+run_cineplex.bat
